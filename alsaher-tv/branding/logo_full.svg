@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs><radialGradient id="bg2" cx="0.5" cy="0.35" r="0.8"><stop offset="0" stop-color="#3B1670"/><stop offset="1" stop-color="#0E0A1A"/></radialGradient></defs>
+  <rect width="1024" height="1024" fill="url(#bg2)"/>
+  <g transform="translate(150,40) scale(1.4)">
+  <defs>
+    <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B57BFF"/><stop offset="0.55" stop-color="#7B2FF0"/><stop offset="1" stop-color="#4A119E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#F0A81C"/>
+    </linearGradient>
+    <linearGradient id="brim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A119E"/><stop offset="0.5" stop-color="#8E44FF"/><stop offset="1" stop-color="#4A119E"/>
+    </linearGradient>
+  </defs>
+  <g id="emblem">
+    <path d="M150 372 C 205 330, 240 250, 262 96 C 270 70, 292 72, 300 96 C 318 170, 330 290, 366 372 Z" fill="url(#hat)"/>
+    <path d="M262 96 C 272 60, 330 52, 352 84 C 330 76, 300 80, 286 110 Z" fill="#7B2FF0"/>
+    <path d="M168 346 C 230 362, 290 362, 352 346 L 362 372 C 290 388, 228 388, 156 372 Z" fill="url(#gold)"/>
+    <ellipse cx="258" cy="384" rx="166" ry="34" fill="url(#brim)"/>
+    <ellipse cx="258" cy="378" rx="140" ry="18" fill="#2A0B5C" opacity="0.55"/>
+    <path d="M236 214 L 236 310 L 312 262 Z" fill="url(#gold)" stroke="#FFF3C4" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M392 120 L 400 146 L 426 154 L 400 162 L 392 188 L 384 162 L 358 154 L 384 146 Z" fill="url(#gold)"/>
+    <path d="M128 168 L 133 184 L 149 189 L 133 194 L 128 210 L 123 194 L 107 189 L 123 184 Z" fill="url(#gold)"/>
+    <path d="M410 250 L 414 262 L 426 266 L 414 270 L 410 282 L 406 270 L 394 266 L 406 262 Z" fill="#FFE08A"/>
+    <circle cx="170" cy="270" r="5" fill="#FFE08A"/>
+    <circle cx="352" cy="220" r="4" fill="#FFE08A"/>
+  </g>
+  </g>
+  <text x="512" y="800" font-family="Poppins" font-weight="bold" font-size="150" fill="#FFFFFF" text-anchor="middle" letter-spacing="6">ALSAHER <tspan fill="url(#gold)">TV</tspan></text>
+  <text x="512" y="920" font-family="DejaVu Sans" font-weight="bold" font-size="80" fill="#C9A6FF" text-anchor="middle">الساحر</text>
+</svg>
